@@ -1,4 +1,4 @@
-from penilaian import hitung_nilai_akhir
+from penilaian import hitung_nilai_akhir, tentukan_grade
 
 print("================================")
 print("PROGRAM PENGHITUNG NILAI MAHASISWA")
@@ -9,5 +9,7 @@ uts = float(input("Masukkan nilai UTS: "))
 uas = float(input("Masukkan nilai UAS: "))
 
 nilai_akhir = hitung_nilai_akhir(tugas, uts, uas)
+grade = tentukan_grade(nilai_akhir)
 
 print(f"Nilai akhir: {nilai_akhir:.2f}")
+print(f"Grade: {grade}")

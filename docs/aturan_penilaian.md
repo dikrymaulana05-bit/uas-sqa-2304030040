@@ -5,3 +5,11 @@
 - Bobot UAS: 40%
 
 Aturan ini digunakan untuk simulasi program.
+
+## Ketentuan Grade
+
+- A: 85–100
+- B: 75 hingga kurang dari 85
+- C: 65 hingga kurang dari 75
+- D: 50 hingga kurang dari 65
+- E: di bawah 50
