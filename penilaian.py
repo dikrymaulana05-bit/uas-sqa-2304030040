@@ -1,6 +1,8 @@
 # Modul perhitungan nilai mahasiswa
+
 def hitung_nilai_akhir(tugas, uts, uas):
     return (tugas * 0.30) + (uts * 0.30) + (uas * 0.40)
+
 
 def tentukan_grade(nilai):
     if nilai >= 85:
@@ -13,3 +15,10 @@ def tentukan_grade(nilai):
         return "D"
     else:
         return "E"
+
+
+def tentukan_status(nilai):
+    if nilai >= 65:
+        return "Lulus"
+    else:
+        return "Tidak Lulus"

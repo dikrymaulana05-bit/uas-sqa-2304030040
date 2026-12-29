@@ -13,3 +13,8 @@ Aturan ini digunakan untuk simulasi program.
 - C: 65 hingga kurang dari 75
 - D: 50 hingga kurang dari 65
 - E: di bawah 50
+
+## Ketentuan Kelulusan
+
+- Nilai akhir 65 atau lebih: Lulus.
+- Nilai akhir kurang dari 65: Tidak Lulus.
