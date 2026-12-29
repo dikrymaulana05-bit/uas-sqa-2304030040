@@ -22,3 +22,10 @@ def tentukan_status(nilai):
         return "Lulus"
     else:
         return "Tidak Lulus"
+def validasi_nilai(teks):
+    nilai = float(teks)
+
+    if not 0 <= nilai <= 100:
+        raise ValueError("Nilai harus antara 0 dan 100.")
+
+    return nilai
