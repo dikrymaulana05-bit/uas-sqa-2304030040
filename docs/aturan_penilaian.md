@@ -18,3 +18,11 @@ Aturan ini digunakan untuk simulasi program.
 
 - Nilai akhir 65 atau lebih: Lulus.
 - Nilai akhir kurang dari 65: Tidak Lulus.
+
+## Ketentuan Validasi Input
+
+- Nilai yang diterima berada pada rentang 0 hingga 100.
+- Input harus berupa angka.
+- Nilai negatif dan nilai di atas 100 ditolak.
+- Input berupa huruf atau teks ditolak.
+- Pengguna diminta memasukkan kembali nilai jika input tidak valid.
